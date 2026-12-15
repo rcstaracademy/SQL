@@ -1,0 +1,21 @@
+create table stud
+(rollno int Primary Key,
+Name nchar(20) not Null,
+max_marks int default 100,
+ob_marks int,
+constraint chk check (ob_marks < max_marks))
+
+drop table stud
+
+insert into stud(rollno,Name,ob_marks) values(101,'Rakhee',56)
+insert into stud(rollno,Name,ob_marks) values(102,'Rakhee',99)
+insert into stud values(104,'Rakhee',50,49)
+
+select * from stud
+select * from emp1
+
+alter table emp1 alter column emp_id int Not Null
+alter table emp1 add constraint pk Primary Key(emp_id)
+
+insert into emp1 values(10,'Rakhee', 20)
+exec sp_help emp1
